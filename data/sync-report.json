@@ -1,0 +1,31 @@
+{
+ "added": 63,
+ "total": 330,
+ "sources": {
+  "beatapi": {
+   "status": "ok",
+   "parsed": 214,
+   "mode": "full"
+  },
+  "apimodels": {
+   "status": "ok",
+   "parsed": 184,
+   "mode": "full"
+  },
+  "liangfei": {
+   "status": "ok",
+   "parsed": 3,
+   "mode": "full"
+  },
+  "gnipbao": {
+   "status": "ok",
+   "parsed": 2,
+   "mode": "full"
+  },
+  "gankun": {
+   "status": "ok",
+   "parsed": 60,
+   "mode": "full"
+  }
+ }
+}

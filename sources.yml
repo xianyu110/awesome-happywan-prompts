@@ -1,0 +1,43 @@
+# Upstream sources for the Alibaba HappyWan (Wan 4.0) prompt collection.
+# mode: full = prompts included; link-only = link/context only; skip = disabled
+# parser: auto = universal structure detector
+
+- id: beatapi
+  repo: BeatAPI/awesome-happywan-prompts
+  branch: main
+  license: MIT
+  mode: full
+  parser: auto
+  note: 214 verified HappyWan video cases with attachments
+
+- id: apimodels
+  repo: apimodels/happywan-prompts
+  branch: main
+  license: MIT
+  mode: full
+  parser: auto
+  note: 184 verified HappyWan videos, 36 verbatim prompts
+
+- id: liangfei
+  repo: liangfeiiiii/feis-happywan-prompt
+  branch: main
+  license: MIT
+  mode: full
+  parser: auto
+  note: HappyWan prompt recipes
+
+- id: gnipbao
+  repo: gnipbao/happywan-45s-prompt-skill
+  branch: main
+  license: MIT
+  mode: full
+  parser: auto
+  note: HappyWan 45s 1+3+1 three-beat prompt framework
+
+- id: gankun
+  repo: gankun2024/awesome-happywan-prompts
+  branch: main
+  license: MIT
+  mode: full
+  parser: auto
+  note: 60 copy-ready HappyWan prompts
